@@ -17,9 +17,9 @@ pageClass: home-page
     </div>
     <strong>微信群</strong>
   </a>
-  <a class="support-group support-group--alternate" href="https://qn.ldxp.cn/c6/5b6c4eecf63b35d906675c87412f2e.jpeg" target="_blank" rel="noopener noreferrer">
+  <a class="support-group support-group--alternate" href="https://qn.ldxp.cn/f9/b77048f95b4aaf4aebb4a35fa06840.png" target="_blank" rel="noopener noreferrer">
     <div class="support-group__media">
-      <img src="https://qn.ldxp.cn/c6/5b6c4eecf63b35d906675c87412f2e.jpeg" alt="QQ群二维码" width="1445" height="2568" decoding="async">
+      <img src="https://qn.ldxp.cn/f9/b77048f95b4aaf4aebb4a35fa06840.png" alt="QQ群二维码" width="1445" height="2568" decoding="async">
     </div>
     <strong>QQ群</strong>
   </a>
