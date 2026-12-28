@@ -74,8 +74,12 @@ pageClass: home-page
     <strong>chatGPT</strong>
     <span>了解GPT拼车方案、封号申诉教程、退款方案等</span>
   </a>
-    <a class="quick-link quick-link--blue" href="/claude/">
+  <a class="quick-link quick-link--blue" href="/claude/">
     <strong>Claude</strong>
     <span>Claude使用教程、如何降低封号概率等。</span>
+  </a>
+  <a class="quick-link quick-link--gold" href="/gemini/recharge-tutorial">
+    <strong>Gemini</strong>
+    <span>Google One AI 订阅自助充值与 Cookie 插件使用教程。</span>
   </a>
 </div>

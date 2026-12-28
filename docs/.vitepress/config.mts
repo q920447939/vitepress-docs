@@ -29,6 +29,13 @@ const sharedSidebar = [
       { text: 'Claude降低封号', link: '/claude/' },
     ],
   },
+  {
+    text: 'Gemini',
+    collapsed: false,
+    items: [
+      { text: 'Gemini 订阅充值与 Cookie 导出教程', link: '/gemini/recharge-tutorial' },
+    ],
+  },
 ]
 
 export default defineConfig({
